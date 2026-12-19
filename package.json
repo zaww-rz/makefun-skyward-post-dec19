@@ -1,0 +1,1 @@
+{"description":"SKYWARD POST — thread 12 storm rings to refuel, drop the mail, land the runway: 3 sorties, 12 rings, 1 lighthouse coast.","engines":{"node":">=22.18"},"license":"MIT","name":"makefun-skyward-post-dec19","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
