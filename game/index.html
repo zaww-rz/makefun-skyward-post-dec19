@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKYWARD POST — thread 12 storm rings to refuel, drop the mail, land the runway</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✉%3C/text%3E%3C/svg%3E">
+<meta name="description" content="A complete flight game: 3 sorties, 12 glowing refuelling rings, parachute mail drops and lighthouse landings over one stormy coast.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1626;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+    font-family: system-ui, sans-serif;
+  }
+  #skyward-post {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 18px 70px rgba(0, 0, 0, 0.65);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="skyward-post" width="1280" height="720"
+  aria-label="Skyward Post flight game canvas. Press Enter to take off, W and S pitch, A and D bank, Shift and Control throttle, Space drops the mail."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
